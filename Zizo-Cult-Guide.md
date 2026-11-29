@@ -81,3 +81,28 @@ These are small mini-objectives you can perform to gain **SECRETS** for use in r
 Secret objectives are not essential to do and do not progress the cult.
 
 <img width="662" height="231" alt="image" src="https://github.com/user-attachments/assets/e9a1e1f8-445b-460f-b0f5-eabc2ce02375" />
+
+### UNREAL WORLD
+
+<img width="177" height="91" alt="image" src="https://github.com/user-attachments/assets/ba9b6a00-b20a-44f2-ad0d-93d75285b66b" />
+
+After you open a gate, you'll notice this pop up in the top right corner of your screen.<BR>
+This is used to both **teleport** and **create your base**.
+
+Once the first gate is open, you unlock the ability to summon a **fuge**.
+
+<img width="207" height="195" alt="image" src="https://github.com/user-attachments/assets/f3a70bcf-ef5a-4d3d-a6a4-dd62ea723766" />
+
+Summon it via a greater sigil.<BR>
+The fuge is the foundation of your base. You are able to **teleport** to it at any time by **clicking the UNREAL WORLD icon in the top right corner**.<BR>
+Anyone you're grabbing will come with!
+
+<img width="185" height="156" alt="image" src="https://github.com/user-attachments/assets/8302e346-c980-4a76-9582-c5f4add2de75" />
+
+This is loud! And it requires 10 seconds of standing still.<BR>
+You are also able to teleport to reality rends, though you aren't able to be specific with it. Good if your base gets raided!
+
+The fuge can be used to produce resources, including **legendary weapons**. Most cult structures must be summoned near a fuge.<BR>
+**Dark shards** are producible at a fuge, and you use them to create cult-only doors and illusory walls. They must be placed with the fuge on-screen.
+
+<img width="273" height="317" alt="image" src="https://github.com/user-attachments/assets/33ad3ec7-3fed-4389-a0f9-dd3261830034" />
